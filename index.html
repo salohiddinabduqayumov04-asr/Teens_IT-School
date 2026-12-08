@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="uz" data-theme="light" data-design="classic" data-anim="on">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#17213F" />
+    <meta name="color-scheme" content="light dark" />
+
+    <title>Teens IT School — Kelajagingni IT bilan yarat!</title>
+    <meta
+      name="description"
+      content="Teens IT School — 2024-yilda tashkil topgan zamonaviy IT ta'lim markazi. Robototexnika, sun'iy intellekt va dasturlash kurslari. Novza bekati yonida, Toshkent."
+    />
+    <meta
+      name="keywords"
+      content="Teens IT School, IT kurslari, robototexnika, sun'iy intellekt, dasturlash, Toshkent, Novza, IT o'quv markazi"
+    />
+    <meta name="author" content="Teens IT School" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="uz_UZ" />
+    <meta property="og:site_name" content="Teens IT School" />
+    <meta property="og:title" content="Teens IT School — Kelajagingni IT bilan yarat!" />
+    <meta
+      property="og:description"
+      content="Robototexnika, sun'iy intellekt va dasturlash. Zamonaviy texnologiyalar olamiga Teens IT School bilan qadam qo'ying."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Teens IT School — zamonaviy IT ta'lim markazi" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Teens IT School — Kelajagingni IT bilan yarat!" />
+    <meta
+      name="twitter:description"
+      content="Robototexnika, sun'iy intellekt va dasturlash kurslari. Novza bekati yonida, Toshkent."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <script>
+      ;(function () {
+        try {
+          var raw = localStorage.getItem('teens-it-school.settings.v1')
+          var s = raw ? JSON.parse(raw) : {}
+          var root = document.documentElement
+          root.setAttribute('data-theme', s.theme === 'dark' ? 'dark' : 'light')
+          root.setAttribute('data-design', s.design === 'glass' ? 'glass' : 'classic')
+          root.setAttribute(
+            'data-anim',
+            s.animations === false ||
+              (!raw && window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+              ? 'off'
+              : 'on',
+          )
+        } catch (error) {
+          /* Settings are optional; defaults stay in place. */
+        }
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Teens IT School",
+        "description": "2024-yilda tashkil topgan zamonaviy IT ta'lim markazi. Robototexnika, sun'iy intellekt va dasturlash yo'nalishlari.",
+        "foundingDate": "2024",
+        "telephone": "+998973037070",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toshkent",
+          "addressCountry": "UZ",
+          "description": "Novza bekati yonida"
+        },
+        "sameAs": [
+          "https://t.me/teens_it_school",
+          "https://instagram.com/teens.it.school"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
